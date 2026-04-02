@@ -16,39 +16,41 @@
   padding: 15px;
   border: 5px solid rgb(255, 1, 1);
   background-color: rgb(255, 115, 0);
+  font-size: 37px;
 }
 .parrent {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  grid-template-rows: repeat(5, 1fr);
-  grid-auto-rows: minmax(250px, auto);
+  grid-auto-rows: minmax(150px, auto);
   gap: 7px;
+  padding-top: 50px;
 }
+
 .item:nth-child(1) {
-  grid-row: 1 / 3;
+  grid-row: 1 /3;
   grid-column: 1 / 2;
 }
 .item:nth-child(3) {
   grid-column: 3 / -1;
-  grid-row: 1 / 2;
+  grid-row: 1 /2;
 }
 .item:nth-child(4) {
   grid-column: 2 / 4;
   grid-row: 2 / 3;
 }
 .item:nth-child(5) {
-  grid-row: -5 / -3;
+  grid-row: 2 / 4;
   grid-column: 4 / -1;
 }
 .item:nth-child(8) {
-  grid-column: 3 / 4;
   grid-row: 3 / 5;
+  grid-column: 3 / 4;
 }
 .item:nth-child(9) {
-  grid-row: 4 / 5;
   grid-column: 1 / 3;
+  grid-row: 4 / 5;
 }
 .item:nth-child(12) {
+  grid-row: 5 / 6;
   grid-column: 2 / 4;
-  grid-row: 5 / -1;
 }
